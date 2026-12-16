@@ -1,0 +1,16 @@
+# Both palettes are defined; the app follows the viewer's system setting,
+# and anyone can switch in the ⋮ menu → Settings → Theme (Light / Dark / System).
+[theme]
+font = "sans-serif"
+
+[theme.light]
+primaryColor = "#1f6f8b"
+backgroundColor = "#f4f7f7"
+secondaryBackgroundColor = "#e6eef0"
+textColor = "#16323a"
+
+[theme.dark]
+primaryColor = "#5fb3cf"
+backgroundColor = "#0e1b1f"
+secondaryBackgroundColor = "#17303a"
+textColor = "#e2eef0"
